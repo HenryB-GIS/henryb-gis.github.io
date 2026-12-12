@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henry Briscoe | Geoinformatik in Graz</title>
+<meta name="description" content="Henry Briscoe, Geograf in Graz. Projekte zu Lärmkartierung, räumlicher Analyse, LiDAR-Datenqualität und interaktiven Karten.">
+<meta name="theme-color" content="#183c38">
+<link rel="canonical" href="https://henryb-gis.github.io/de/">
+<link rel="alternate" hreflang="en" href="https://henryb-gis.github.io/">
+<link rel="alternate" hreflang="de" href="https://henryb-gis.github.io/de/">
+<link rel="alternate" hreflang="x-default" href="https://henryb-gis.github.io/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header><div class="wrap nav"><a class="brand" href="./">Henry Briscoe<span>Geoinformatik</span></a><nav aria-label="Hauptnavigation"><span class="main-links"><a href="#projects">Projekte</a><a href="#about">Über mich</a><a href="https://github.com/HenryB-GIS">GitHub ↗</a></span><span class="lang" role="group" aria-label="Sprache"><a lang="en" hreflang="en" href="../" aria-label="English">EN</a><span aria-current="page" aria-label="Deutsch">DE</span></span></nav></div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="intro-title">
+<div><p class="eyebrow">Geograf · MSc (CE) Geoinformatik</p><h1 id="intro-title">Geodaten verstehen.<br>Ergebnisse prüfen.</h1><p class="lead intro">Ich bin Henry Briscoe, Geograf in Graz. Mit GIS untersuche ich zum Beispiel, wie Gebäudehöhen die Lärmberechnung beeinflussen und wo die Steiermark am abgelegensten ist.</p><a class="button" href="#projects">Projekte ansehen ↓</a></div>
+<aside class="hero-note" aria-label="Ausbildung und Profil"><p><strong>MSc (CE) Geoinformatik, mit Auszeichnung</strong><br>Universität Salzburg · UNIGIS · 2026</p><dl><dt>Standort</dt><dd>Graz, Österreich</dd><dt>Schwerpunkte</dt><dd>Räumliche Analyse<br>Geodatenverarbeitung</dd></dl><span class="tag">Englisch (Muttersprache) · Deutsch (C1)</span></aside>
+</section>
+<section class="wrap" id="projects" aria-labelledby="projects-title">
+<div class="section-head"><h2 id="projects-title">Ausgewählte Projekte</h2><div class="demos" role="group" aria-label="Direkt ausprobieren"><span>Direkt ausprobieren</span><a href="https://henryb-gis.github.io/Remotest_Point/">Steiermark-Karte <span aria-hidden="true">↗</span></a><a href="https://henryb-gis.github.io/lidar-inspection-web/">3D-Punktwolke <span aria-hidden="true">↗</span></a><a href="https://henryb-gis.github.io/st-andrews-bus-map/">Buskarte St Andrews <span aria-hidden="true">↗</span></a></div></div>
+<p class="demo-note">Die interaktiven Karten, die 3D-Ansicht und die Projektdokumentation sind auf Englisch.</p>
+<article class="project" aria-labelledby="noise-title">
+<div><p class="meta">01 / Masterarbeit · Graz</p><h3 id="noise-title">Wie stark verändern Gebäudemodelle eine Lärmkarte?</h3>
+<p class="summary">In ausgewählten Gebieten von Graz verglich ich die berechneten Lärmpegel an 9.005 Punkten im 1-m-Raster. Mit den neuen Gebäudehöhen änderte sich der Pegel im <strong>Mittel um +0,08 dB</strong>. An einem einzelnen Punkt betrug die Zunahme <strong>5,20 dB</strong>.</p><p>Ich rekonstruierte Gebäude aus LiDAR-Daten und verglich zwei Modelle mit jeweils 4.713 Gebäuden und weiteren Hindernissen. Grundrisse, Gelände, Schallquellen und Berechnungspunkte blieben gleich. So ließ sich der Einfluss der Gebäudehöhen untersuchen.</p>
+<p class="detail">In die Schallberechnung gingen die überarbeiteten Höhen ein. Die detaillierten Dachformen blieben auf die Gebäuderekonstruktion beschränkt. Ohne unabhängige Messungen bleibt offen, welches Modell die tatsächliche Lärmbelastung besser abbildet.</p>
+<div class="links"><a href="https://github.com/HenryB-GIS/msc-thesis-noise-mapping">Zur Fallstudie →</a><a href="https://eplus.uni-salzburg.at/urn/urn:nbn:at:at-ubs:1-67963">Zur Masterarbeit ↗</a></div></div>
+<aside class="evidence" aria-label="Vergleich der Lärmmodelle">
+<div class="label">Spannweite der Pegeldifferenzen</div>
+<dl class="ranges">
+<div><dt>10-m-Raster</dt><dd>−3,20 bis +1,60 dB</dd><dd class="track" aria-hidden="true" style="--left:8%;--width:48%"></dd></div>
+<div><dt>Ausgewählte 1-m-Raster</dt><dd>−2,40 bis +5,20 dB</dd><dd class="track" aria-hidden="true" style="--left:16%;--width:76%"></dd></div>
+<div><dt>Nahe an Fassaden</dt><dd>−0,20 bis +3,20 dB</dd><dd class="track" aria-hidden="true" style="--left:38%;--width:34%"></dd></div>
+</dl>
+<p>Die Balken zeigen die kleinste und größte Differenz beim Tag-Abend-Nacht-Lärmindex (Lden). Der Strich markiert die Null. Positive Werte bedeuten einen höheren Pegel im überarbeiteten Modell.</p>
+<p>Die drei Gruppen decken unterschiedliche Gebiete ab. <a href="https://github.com/HenryB-GIS/msc-thesis-noise-mapping#selected-results">Zur Ergebnistabelle</a></p>
+<p class="rule">ArcGIS Pro · CloudCompare · Roofer · CityJSON · iNoise · CNOSSOS-EU</p></aside>
+</article>
+<article class="project" aria-labelledby="remote-title">
+<div><p class="meta">02 / Räumliche Analyse · Steiermark</p><h3 id="remote-title">Wo in der Steiermark ist die nächste Straße am weitesten entfernt?</h3>
+<p class="summary">Die Antwort hängt davon ab, welche Forstwege als Straßen zählen. Die interaktive Karte zeigt, wie sich der gesuchte Punkt und die Entfernung zur nächsten Straße bei drei unterschiedlichen Definitionen ändern.</p><p>Zählt man einen einzigen umstrittenen Weg dazu, verschiebt sich der abgelegenste Punkt um <strong>11,407 km</strong>. Bezieht man alle infrage kommenden schlecht ausgebauten Wege ein, sind es nur <strong>336 m</strong>. Denn damit ändern sich auch die Entfernungen an anderen möglichen Standorten.</p>
+<p class="detail">Der Python-Code, die Ergebnisse und die Prüfschritte sind auf GitHub dokumentiert. KI unterstützte mich bei der Umsetzung, der Dokumentation und der Karte. Die rechnerische Genauigkeit sagt nichts darüber aus, ob alle Wege erfasst und tatsächlich befahrbar sind.</p>
+<div class="links"><a href="https://henryb-gis.github.io/Remotest_Point/">Zur interaktiven Karte →</a><a href="https://github.com/HenryB-GIS/Remotest_Point">Code, Methode und Ergebnisse ↗</a></div></div>
+<aside class="evidence" aria-label="Entfernung zur nächsten Straße"><div class="label">Bei der Standardauswahl</div><div class="number">4,812 <small>km</small></div><p>Luftlinie liegen zwischen dem ermittelten Punkt im Toten Gebirge und der nächsten berücksichtigten Straße.</p><p class="rule"><strong>Was in die Berechnung einfließt</strong><br>Die Suche berücksichtigt auch Straßen jenseits der Landesgrenze. Die Straßendaten stammen vom 1. November 2026.</p><p>Python · GDAL · Räumliche Suche · Sensitivitätsanalyse<br>Code und interaktive Karte verfügbar</p></aside>
+</article>
+<article class="project" aria-labelledby="lidar-title">
+<div><p class="meta">03 / LiDAR-Datenqualität · Gisborne, Neuseeland</p><h3 id="lidar-title">Was geht bei der Konvertierung einer Punktwolke verloren?</h3>
+<p class="summary">Meine ursprüngliche 3D-Ansicht enthielt alle 677.901 Punkte. Beim Vergleich mit den Ausgangsdaten fiel auf, dass bei 66.130 Punkten die Anzahl der Laserechos abwich. Auch der Nahinfrarotkanal ging verloren.</p><p>Ein Laserpuls kann zuerst an der Baumkrone und dann am Boden reflektiert werden. Die Reihenfolge der Echos hilft dabei, die gemessenen Strukturen zu deuten.</p>
+<p class="detail">Für UNIGIS untersuchte ich die Punktwolke und erstellte die erste Webansicht. Mit KI-Unterstützung kamen ein Python-Prüfverfahren, die Korrektur zweier Echofelder und eine neue 3D-Ansicht hinzu. Geprüft wurde die Datenübertragung. Die Genauigkeit der Vermessung bleibt offen.</p>
+<div class="links"><a href="https://henryb-gis.github.io/lidar-inspection-web/">Punktwolke in 3D öffnen →</a><a href="https://github.com/HenryB-GIS/lidar-inspection-web">Code und Datenprüfung ↗</a></div></div>
+<aside class="evidence" aria-label="Überprüfte LiDAR-Stichprobe"><div class="label">Stichprobe für die 3D-Ansicht</div><div class="number">80.003 <small>Punkte</small></div><p>Nach der Korrektur stimmten beide Echofelder für jeden Punkt der Stichprobe mit den Quelldaten überein.</p><p class="rule"><strong>In der 3D-Ansicht</strong><br>Unter „Colour by“ lässt sich zwischen „Height“ und „Return number“ wechseln. So kann man die Höhe der Baumkronen mit der Reihenfolge der Echos vergleichen.</p><p>Python · laspy · NumPy · Potree · GitHub Actions</p></aside>
+</article>
+<article class="project" aria-labelledby="st-andrews-title">
+<div><p class="meta">04 / Webkartografie · St Andrews</p><h3 id="st-andrews-title">Von der Haltestellenliste zur interaktiven Karte</h3>
+<p class="summary">Auf der Leaflet-Karte lassen sich 121 Bushaltestellen in St Andrews nach Namen oder Kennung suchen. Vor der Veröffentlichung wurde die Auswahl mit den archivierten NaPTAN-Daten abgeglichen.</p><p><strong>Für die ursprüngliche Studienaufgabe</strong> wählte ich die Datensätze aus, bereinigte sie, prüfte die Lage in ArcGIS Pro und passte eine Kartenvorlage an. Die neue Oberfläche und die Datenprüfungen entstanden mit KI-Unterstützung.</p>
+<p class="detail">Die Daten zeigen den Stand von 2024. Die manuell zugeordneten Liniennummern fehlen in der Webversion, weil ich sie nicht unabhängig überprüfen konnte.</p>
+<div class="links"><a href="https://henryb-gis.github.io/st-andrews-bus-map/">Zur Haltestellenkarte →</a><a href="https://github.com/HenryB-GIS/st-andrews-bus-map">Code, Quellen und Prüfung ↗</a></div></div>
+<aside class="evidence" aria-label="Prüfung der Haltestellendaten"><div class="label">Mit der Originalquelle abgeglichen</div><div class="number">121 <small>Haltestellen</small></div><p>Alle ausgewählten Kennungen, Namen und Koordinaten stimmen mit dem Archiv überein. Jede Kennung kommt genau einmal vor.</p><p class="rule">Leaflet · GeoJSON · Datenprüfung mit Python<br>Historische Haltestellen auf aktueller Hintergrundkarte</p></aside>
+</article>
+<article class="project" aria-labelledby="tutor-title">
+<div><p class="meta">05 / Technische Dokumentation · Fallstudie</p><h3 id="tutor-title">Woher stammt eine technische Anleitung?</h3>
+<p class="summary">Ein lokal laufender Prototyp zeigt, wie sich Arbeitsschritte in der Luftbildauswertung mit Quellen belegen lassen. Er fragt nach fehlenden Angaben und weist auf Lücken hin.</p><p><strong>Ich habe die Bildverarbeitung selbst durchgeführt,</strong> die Anforderungen formuliert, Quellen geprüft und die Anwendung getestet. ChatGPT und Codex haben große Teile der Programmierung übernommen.</p>
+<p class="detail">Das Programm wählt vorab geprüfte Erklärungen aus. Beim Test zeigte sich, dass es eine Frage mitunter auch dann nicht beantworten konnte, wenn die passende Information bereits in der Dokumentation stand.</p>
+<div class="links"><a href="https://github.com/HenryB-GIS/AI-tutor-workflow">Konzept und Auswertung →</a></div></div>
+<aside class="evidence" aria-label="Prüfkriterien für die Anleitungen"><div class="label">Prüfung der Anleitungen</div><ul class="proof"><li><b>Kontext</b>Bearbeitungsstand und Softwareversion</li><li><b>Belege</b>Geprüfte Aussagen und zugehörige Textstellen</li><li><b>Auswertung</b>Abnahmetests und dokumentierte Fehler</li></ul><p class="rule">Anforderungsanalyse · Fehlersuche · Softwaretests<br>Öffentliche Dokumentation eines privaten Prototyps</p></aside>
+</article>
+</section>
+<section class="wrap about" id="about" aria-labelledby="about-title">
+<div><p class="eyebrow">Über mich</p><h2 id="about-title">Von der Lehre zur<br>Geoinformatik</h2><p>Nach vielen Jahren in der Lehre wechsle ich in die angewandte Geoinformatik. Im Masterstudium habe ich mich intensiv mit GIS, Punktwolken, Photogrammetrie und räumlicher Modellierung beschäftigt. Aus der Lehre bringe ich die Erfahrung mit, komplexe Sachverhalte verständlich zu erklären.</p><p>Ich suche eine Stelle in Österreich oder mit der Möglichkeit, ortsunabhängig zu arbeiten. Besonders interessieren mich räumliche Analysen, Geodatenverarbeitung und Qualitätssicherung. Ich arbeite auf Deutsch und Englisch und vertiefe derzeit meine Kenntnisse in Python, SQL und PostGIS.</p><a href="https://github.com/HenryB-GIS">Zu meinem GitHub-Profil →</a></div>
+<div><h3>Fachliche Schwerpunkte</h3><ul class="skills"><li><strong>Datenaufbereitung und Qualitätssicherung</strong>Raster- und Vektordaten auf Vollständigkeit prüfen, Koordinatensysteme abgleichen und Datensätze vergleichen.</li><li><strong>Punktwolken und Modellierung</strong>LiDAR-Daten untersuchen, Gebäude rekonstruieren und Informationsverluste beim Datenaustausch erkennen.</li><li><strong>Nachvollziehbare Analysen</strong>Annahmen offenlegen, Ergebnisse sichern und prüfen, wie sich geänderte Annahmen auswirken.</li><li><strong>Technische Kommunikation</strong>Methoden erklären, Belege prüfen und Grenzen der Ergebnisse benennen.</li></ul></div>
+</section>
+<div class="wrap"><aside class="next" aria-labelledby="next-title"><h2 id="next-title">In Vorbereitung</h2><p>Weitere Fallstudien behandeln die Bevölkerungsentwicklung in London, die Photogrammetrie an der Taugl und die Erreichbarkeit von Altglascontainern in Salzburg. Ich überprüfe die ursprünglichen Ergebnisse und dokumentiere die einzelnen Arbeitsschritte.</p></aside></div>
+</main>
+<footer><div class="wrap footer"><p>Henry Briscoe · Graz, Österreich</p><p>Die Projekte erläutern die Datenquellen, meinen Beitrag und die Grenzen der Ergebnisse. <a href="https://github.com/HenryB-GIS/henryb-gis.github.io">Quellcode der Website</a></p></div></footer>
+</body></html>
