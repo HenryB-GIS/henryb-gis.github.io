@@ -73,6 +73,16 @@ class PortfolioTests(unittest.TestCase):
             self.assertIn(HOME + demo + '/', destinations(self.en))
         self.assertEqual(len(self.en.elements('article')), len(self.de.elements('article')))
 
+    def test_london_project(self):
+        repo = "https://github.com/HenryB-GIS/london-population-postgis"
+        for page, page_dir in [(self.en, ROOT), (self.de, ROOT / "de")]:
+            self.assertIn(repo, page.links())
+            self.assertIn(repo + "/blob/main/results/population-change.pdf", page.links())
+            previews = [a for a in page.elements("img") if a["src"].endswith("images/london.png")]
+            self.assertEqual(len(previews), 1)
+            self.assertTrue(previews[0]["alt"].strip())
+            self.assertTrue((page_dir / previews[0]["src"]).is_file())
+
     def test_numbers_and_plot_agree(self):
         self.assertCountEqual(self.en.numbers(), [x.translate(str.maketrans(',.', '.,'))
                                                    for x in self.de.numbers()])

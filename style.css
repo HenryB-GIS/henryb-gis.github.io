@@ -142,3 +142,8 @@ nav{display:contents}
 .evidence{padding:20px}
 .section-head{flex-wrap:wrap;gap:14px}
 }
+
+.london-preview{margin:0;align-self:center;max-width:100%;min-width:0}
+.london-preview>a{display:block;border:1px solid var(--line);background:white}
+.london-preview img{display:block;width:100%;height:auto}
+.london-preview figcaption{font-size:14px;color:var(--muted);margin-top:8px}
