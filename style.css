@@ -57,9 +57,6 @@ h3{font-size:29px;margin-bottom:17px}
 .skills{margin:0;padding:0;list-style:none}
 .skills li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
 .skills strong{display:block}
-.next{padding:28px 32px;background:var(--white);border:1px solid var(--line);border-radius:8px;margin-bottom:64px}
-.next h2{font-size:21px;letter-spacing:-.02em;margin-bottom:12px}
-.next p{font-size:15px;color:var(--muted);margin-bottom:0;max-width:65em}
 footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--muted)}
 .footer{display:flex;justify-content:space-between;gap:25px}
 .footer p{margin:0}
@@ -101,7 +98,6 @@ nav{gap:15px;font-size:13px;flex-wrap:wrap;justify-content:flex-end;max-width:16
 .evidence{padding:22px}
 .number{font-size:44px}
 .about{grid-template-columns:1fr;gap:27px;padding-top:45px;padding-bottom:38px}
-.next{padding:23px;margin-bottom:42px}
 .footer{display:block}
 .footer p+p{margin-top:12px}
 }
@@ -115,8 +111,8 @@ nav{gap:15px;font-size:13px;flex-wrap:wrap;justify-content:flex-end;max-width:16
 .lang a:hover{background:var(--white);text-decoration:underline}
 .lang a:focus-visible{outline-offset:1px}
 .hero>*,.project>*,.about>*,.section-head>*{min-width:0}
-.project,.about,.hero,.section-head,.next{overflow-wrap:anywhere}
-:lang(de) :is(.project p,.about p,.skills li,.next p,.proof li){hyphens:auto}
+.project,.about,.hero,.section-head{overflow-wrap:anywhere}
+:lang(de) :is(.project p,.about p,.skills li,.proof li){hyphens:auto}
 :lang(de) h1{font-size:clamp(29px,4.35vw,55px)}
 :lang(de) .number small{font-size:clamp(18px,2vw,22px)}
 :lang(de) .section-head{flex-wrap:wrap;gap:12px 30px}
@@ -142,8 +138,3 @@ nav{display:contents}
 .evidence{padding:20px}
 .section-head{flex-wrap:wrap;gap:14px}
 }
-
-.london-preview{margin:0;align-self:center;max-width:100%;min-width:0}
-.london-preview>a{display:block;border:1px solid var(--line);background:white}
-.london-preview img{display:block;width:100%;height:auto}
-.london-preview figcaption{font-size:14px;color:var(--muted);margin-top:8px}

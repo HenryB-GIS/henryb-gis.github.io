@@ -69,19 +69,23 @@ class PortfolioTests(unittest.TestCase):
         def destinations(page):
             return [url for url in page.links() if url.startswith('https://')]
         self.assertEqual(destinations(self.en), destinations(self.de))
-        for demo in ['Remotest_Point', 'lidar-inspection-web', 'st-andrews-bus-map']:
-            self.assertIn(HOME + demo + '/', destinations(self.en))
-        self.assertEqual(len(self.en.elements('article')), len(self.de.elements('article')))
+        self.assertIn(HOME + 'Remotest_Point/', destinations(self.en))
+        expected = ['noise-title', 'remote-title', 'tutor-title']
+        for page in [self.en, self.de]:
+            self.assertEqual([a['aria-labelledby'] for a in page.elements('article')], expected)
+            self.assertEqual([url for url in page.links() if url.startswith(HOME)],
+                             [HOME + 'Remotest_Point/', HOME + 'Remotest_Point/'])
 
-    def test_london_project(self):
-        repo = "https://github.com/HenryB-GIS/london-population-postgis"
-        for page, page_dir in [(self.en, ROOT), (self.de, ROOT / "de")]:
-            self.assertIn(repo, page.links())
-            self.assertIn(repo + "/blob/main/results/population-change.pdf", page.links())
-            previews = [a for a in page.elements("img") if a["src"].endswith("images/london.png")]
-            self.assertEqual(len(previews), 1)
-            self.assertTrue(previews[0]["alt"].strip())
-            self.assertTrue((page_dir / previews[0]["src"]).is_file())
+    def test_featured_repositories(self):
+        base = 'https://github.com/HenryB-GIS/'
+        expected = {'msc-thesis-noise-mapping', 'Remotest_Point', 'AI-tutor-workflow',
+                    'henryb-gis.github.io'}
+        for page, folder in [(self.en, ROOT), (self.de, ROOT / 'de')]:
+            self.assertEqual({url[len(base):].split('#')[0] for url in page.links()
+                              if url.startswith(base)}, expected)
+            for image in page.elements('img'):
+                self.assertTrue(image['alt'].strip())
+                self.assertTrue((folder / image['src']).is_file())
 
     def test_numbers_and_plot_agree(self):
         self.assertCountEqual(self.en.numbers(), [x.translate(str.maketrans(',.', '.,'))
